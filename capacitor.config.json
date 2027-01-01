@@ -1,0 +1,8 @@
+{
+  "appId": "com.quireforge.app",
+  "appName": "QUIRE-FORGE",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

@@ -1,0 +1,622 @@
+{
+  "cases": [
+    {
+      "id": "units-vectors-0001",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          210
+        ]
+      },
+      "expected": 9601200
+    },
+    {
+      "id": "units-vectors-0002",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          297
+        ]
+      },
+      "expected": 13578840
+    },
+    {
+      "id": "units-vectors-0003",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          148
+        ]
+      },
+      "expected": 6766560
+    },
+    {
+      "id": "units-vectors-0004",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          105
+        ]
+      },
+      "expected": 4800600
+    },
+    {
+      "id": "units-vectors-0005",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          125
+        ]
+      },
+      "expected": 5715000
+    },
+    {
+      "id": "units-vectors-0006",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          420
+        ]
+      },
+      "expected": 19202400
+    },
+    {
+      "id": "units-vectors-0007",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          320
+        ]
+      },
+      "expected": 14630400
+    },
+    {
+      "id": "units-vectors-0008",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          1000
+        ]
+      },
+      "expected": 45720000
+    },
+    {
+      "id": "units-vectors-0009",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          1
+        ]
+      },
+      "expected": 45720
+    },
+    {
+      "id": "units-vectors-0010",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          72
+        ]
+      },
+      "expected": 3291840
+    },
+    {
+      "id": "units-vectors-0011",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          12
+        ]
+      },
+      "expected": 548640
+    },
+    {
+      "id": "units-vectors-0012",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          381
+        ]
+      },
+      "expected": 17419320
+    },
+    {
+      "id": "units-vectors-0013",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          635
+        ]
+      },
+      "expected": 29032200
+    },
+    {
+      "id": "units-vectors-0014",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          912
+        ]
+      },
+      "expected": 41696640
+    },
+    {
+      "id": "units-vectors-0015",
+      "input": {
+        "op": "toTicksPt",
+        "args": [
+          612
+        ]
+      },
+      "expected": 9870948
+    },
+    {
+      "id": "units-vectors-0016",
+      "input": {
+        "op": "toTicksPt",
+        "args": [
+          792
+        ]
+      },
+      "expected": 12774168
+    },
+    {
+      "id": "units-vectors-0017",
+      "input": {
+        "op": "toTicksPt",
+        "args": [
+          72
+        ]
+      },
+      "expected": 1161288
+    },
+    {
+      "id": "units-vectors-0018",
+      "input": {
+        "op": "toTicksPt",
+        "args": [
+          36
+        ]
+      },
+      "expected": 580644
+    },
+    {
+      "id": "units-vectors-0019",
+      "input": {
+        "op": "toTicksPt",
+        "args": [
+          1
+        ]
+      },
+      "expected": 16129
+    },
+    {
+      "id": "units-vectors-0020",
+      "input": {
+        "op": "toTicksPt",
+        "args": [
+          1000
+        ]
+      },
+      "expected": 16129000
+    },
+    {
+      "id": "units-vectors-0021",
+      "input": {
+        "op": "toTicksPt",
+        "args": [
+          595
+        ]
+      },
+      "expected": 9596755
+    },
+    {
+      "id": "units-vectors-0022",
+      "input": {
+        "op": "toTicksPt",
+        "args": [
+          842
+        ]
+      },
+      "expected": 13580618
+    },
+    {
+      "id": "units-vectors-0023",
+      "input": {
+        "op": "toTicksPica",
+        "args": [
+          1
+        ]
+      },
+      "expected": 193548
+    },
+    {
+      "id": "units-vectors-0024",
+      "input": {
+        "op": "toTicksPica",
+        "args": [
+          12
+        ]
+      },
+      "expected": 2322576
+    },
+    {
+      "id": "units-vectors-0025",
+      "input": {
+        "op": "toTicksPica",
+        "args": [
+          72
+        ]
+      },
+      "expected": 13935456
+    },
+    {
+      "id": "units-vectors-0026",
+      "input": {
+        "op": "toTicksPica",
+        "args": [
+          6
+        ]
+      },
+      "expected": 1161288
+    },
+    {
+      "id": "units-vectors-0027",
+      "input": {
+        "op": "toTicksPica",
+        "args": [
+          100
+        ]
+      },
+      "expected": 19354800
+    },
+    {
+      "id": "units-vectors-0028",
+      "input": {
+        "op": "toTicksPica",
+        "args": [
+          50
+        ]
+      },
+      "expected": 9677400
+    },
+    {
+      "id": "units-vectors-0029",
+      "input": {
+        "op": "toTicksIn",
+        "args": [
+          8500
+        ]
+      },
+      "expected": 9870948
+    },
+    {
+      "id": "units-vectors-0030",
+      "input": {
+        "op": "toTicksIn",
+        "args": [
+          11000
+        ]
+      },
+      "expected": 12774168
+    },
+    {
+      "id": "units-vectors-0031",
+      "input": {
+        "op": "toTicksIn",
+        "args": [
+          1
+        ]
+      },
+      "expected": 1161
+    },
+    {
+      "id": "units-vectors-0032",
+      "input": {
+        "op": "toTicksIn",
+        "args": [
+          1000
+        ]
+      },
+      "expected": 1161288
+    },
+    {
+      "id": "units-vectors-0033",
+      "input": {
+        "op": "toTicksIn",
+        "args": [
+          12700
+        ]
+      },
+      "expected": 14748358
+    },
+    {
+      "id": "units-vectors-0034",
+      "input": {
+        "op": "toTicksIn",
+        "args": [
+          825
+        ]
+      },
+      "expected": 958063
+    },
+    {
+      "id": "units-vectors-0035",
+      "input": {
+        "op": "toTicksIn",
+        "args": [
+          17000
+        ]
+      },
+      "expected": 19741896
+    },
+    {
+      "id": "units-vectors-0036",
+      "input": {
+        "op": "toPt",
+        "args": [
+          9601200
+        ]
+      },
+      "expected": 595
+    },
+    {
+      "id": "units-vectors-0037",
+      "input": {
+        "op": "toPt",
+        "args": [
+          13578840
+        ]
+      },
+      "expected": 842
+    },
+    {
+      "id": "units-vectors-0038",
+      "input": {
+        "op": "toPt",
+        "args": [
+          9870948
+        ]
+      },
+      "expected": 612
+    },
+    {
+      "id": "units-vectors-0039",
+      "input": {
+        "op": "toPt",
+        "args": [
+          12774168
+        ]
+      },
+      "expected": 792
+    },
+    {
+      "id": "units-vectors-0040",
+      "input": {
+        "op": "toPt",
+        "args": [
+          16129
+        ]
+      },
+      "expected": 1
+    },
+    {
+      "id": "units-vectors-0041",
+      "input": {
+        "op": "toPt",
+        "args": [
+          32258
+        ]
+      },
+      "expected": 2
+    },
+    {
+      "id": "units-vectors-0042",
+      "input": {
+        "op": "toPt",
+        "args": [
+          45720
+        ]
+      },
+      "expected": 3
+    },
+    {
+      "id": "units-vectors-0043",
+      "input": {
+        "op": "toPt",
+        "args": [
+          1161288
+        ]
+      },
+      "expected": 72
+    },
+    {
+      "id": "units-vectors-0044",
+      "input": {
+        "op": "toPt",
+        "args": [
+          193548
+        ]
+      },
+      "expected": 12
+    },
+    {
+      "id": "units-vectors-0045",
+      "input": {
+        "op": "toMm100",
+        "args": [
+          9601200
+        ]
+      },
+      "expected": 21000
+    },
+    {
+      "id": "units-vectors-0046",
+      "input": {
+        "op": "toMm100",
+        "args": [
+          731520
+        ]
+      },
+      "expected": 1600
+    },
+    {
+      "id": "units-vectors-0047",
+      "input": {
+        "op": "toMm100",
+        "args": [
+          13578840
+        ]
+      },
+      "expected": 29700
+    },
+    {
+      "id": "units-vectors-0048",
+      "input": {
+        "op": "toMm100",
+        "args": [
+          45720
+        ]
+      },
+      "expected": 100
+    },
+    {
+      "id": "units-vectors-0049",
+      "input": {
+        "op": "toMm100",
+        "args": [
+          1161288
+        ]
+      },
+      "expected": 2540
+    },
+    {
+      "id": "units-vectors-0050",
+      "input": {
+        "op": "toMm100",
+        "args": [
+          263347
+        ]
+      },
+      "expected": 576
+    },
+    {
+      "id": "units-vectors-0051",
+      "input": {
+        "op": "toMm100",
+        "args": [
+          109728
+        ]
+      },
+      "expected": 240
+    },
+    {
+      "id": "units-vectors-0052",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          0
+        ]
+      },
+      "expected": {
+        "error": "LENGTH_RANGE"
+      }
+    },
+    {
+      "id": "units-vectors-0053",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          -1
+        ]
+      },
+      "expected": {
+        "error": "LENGTH_RANGE"
+      }
+    },
+    {
+      "id": "units-vectors-0054",
+      "input": {
+        "op": "toTicksMm",
+        "args": [
+          -210
+        ]
+      },
+      "expected": {
+        "error": "LENGTH_RANGE"
+      }
+    },
+    {
+      "id": "units-vectors-0055",
+      "input": {
+        "op": "toTicksPt",
+        "args": [
+          0
+        ]
+      },
+      "expected": {
+        "error": "LENGTH_RANGE"
+      }
+    },
+    {
+      "id": "units-vectors-0056",
+      "input": {
+        "op": "toTicksPt",
+        "args": [
+          -612
+        ]
+      },
+      "expected": {
+        "error": "LENGTH_RANGE"
+      }
+    },
+    {
+      "id": "units-vectors-0057",
+      "input": {
+        "op": "toTicksPica",
+        "args": [
+          0
+        ]
+      },
+      "expected": {
+        "error": "LENGTH_RANGE"
+      }
+    },
+    {
+      "id": "units-vectors-0058",
+      "input": {
+        "op": "toTicksIn",
+        "args": [
+          0
+        ]
+      },
+      "expected": {
+        "error": "LENGTH_RANGE"
+      }
+    },
+    {
+      "id": "units-vectors-0059",
+      "input": {
+        "op": "toPt",
+        "args": [
+          0
+        ]
+      },
+      "expected": {
+        "error": "LENGTH_RANGE"
+      }
+    },
+    {
+      "id": "units-vectors-0060",
+      "input": {
+        "op": "toMm100",
+        "args": [
+          0
+        ]
+      },
+      "expected": {
+        "error": "LENGTH_RANGE"
+      }
+    }
+  ]
+}
