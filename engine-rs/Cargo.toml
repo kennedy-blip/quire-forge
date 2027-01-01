@@ -1,0 +1,21 @@
+[package]
+name = "quire-forge-engine"
+version = "1.0.0"
+edition = "2021"
+description = "QUIRE-FORGE prepress arithmetic engine (Rust reference implementation)"
+license = "MIT"
+
+[lib]
+name = "quire_forge_engine"
+path = "src/lib.rs"
+
+[[bin]]
+name = "quire-forge-engine"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3

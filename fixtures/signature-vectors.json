@@ -1,0 +1,10766 @@
+{
+  "cases": [
+    {
+      "id": "signature-vectors-0001",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          48,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 48,
+        "padding": 0,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0002",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          40,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 40,
+        "padding": 0,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0003",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          36,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 36,
+        "padding": 0,
+        "paddedPages": 36,
+        "sizes": [
+          32,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0004",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          28,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 28,
+        "padding": 0,
+        "paddedPages": 28,
+        "sizes": [
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0005",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          24,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 24,
+        "padding": 0,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0006",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          20,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 20,
+        "padding": 0,
+        "paddedPages": 20,
+        "sizes": [
+          16,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0007",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          64,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 64,
+        "padding": 0,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0008",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          68,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 68,
+        "padding": 0,
+        "paddedPages": 68,
+        "sizes": [
+          32,
+          32,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0009",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          100,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 100,
+        "padding": 0,
+        "paddedPages": 100,
+        "sizes": [
+          32,
+          32,
+          32,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0010",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          96,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 96,
+        "padding": 0,
+        "paddedPages": 96,
+        "sizes": [
+          32,
+          32,
+          32
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0011",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          18,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 18,
+        "padding": 2,
+        "paddedPages": 20,
+        "sizes": [
+          16,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0012",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          6,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 6,
+        "padding": 2,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0013",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          2,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 2,
+        "padding": 2,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0014",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          21,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 21,
+        "padding": 3,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0015",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          4,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 4,
+        "padding": 0,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0016",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          8,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 8,
+        "padding": 0,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0017",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          12,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 12,
+        "padding": 0,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0018",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          16,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 16,
+        "padding": 0,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0019",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          32,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 32,
+        "padding": 0,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0020",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          44,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 44,
+        "padding": 0,
+        "paddedPages": 44,
+        "sizes": [
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0021",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          52,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 52,
+        "padding": 0,
+        "paddedPages": 52,
+        "sizes": [
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0022",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          60,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 60,
+        "padding": 0,
+        "paddedPages": 60,
+        "sizes": [
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0023",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          72,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 72,
+        "padding": 0,
+        "paddedPages": 72,
+        "sizes": [
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0024",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          80,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 80,
+        "padding": 0,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0025",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          88,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 88,
+        "padding": 0,
+        "paddedPages": 88,
+        "sizes": [
+          32,
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0026",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          120,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 120,
+        "padding": 0,
+        "paddedPages": 120,
+        "sizes": [
+          32,
+          32,
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0027",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          200,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 200,
+        "padding": 0,
+        "paddedPages": 200,
+        "sizes": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 7
+      }
+    },
+    {
+      "id": "signature-vectors-0028",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          400,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 400,
+        "padding": 0,
+        "paddedPages": 400,
+        "sizes": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 13
+      }
+    },
+    {
+      "id": "signature-vectors-0029",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          1000,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 1000,
+        "padding": 0,
+        "paddedPages": 1000,
+        "sizes": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 32
+      }
+    },
+    {
+      "id": "signature-vectors-0030",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          4000,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 4000,
+        "padding": 0,
+        "paddedPages": 4000,
+        "sizes": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "signatureCount": 125
+      }
+    },
+    {
+      "id": "signature-vectors-0031",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          1,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 1,
+        "padding": 3,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0032",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          2,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 2,
+        "padding": 2,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0033",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          3,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 3,
+        "padding": 1,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0034",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          5,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 5,
+        "padding": 3,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0035",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          7,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 7,
+        "padding": 1,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0036",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          9,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 9,
+        "padding": 3,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0037",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          10,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 10,
+        "padding": 2,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0038",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          11,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 11,
+        "padding": 1,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0039",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          13,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 13,
+        "padding": 3,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0040",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          14,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 14,
+        "padding": 2,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0041",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          15,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 15,
+        "padding": 1,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0042",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          17,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 17,
+        "padding": 3,
+        "paddedPages": 20,
+        "sizes": [
+          16,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0043",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          19,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 19,
+        "padding": 1,
+        "paddedPages": 20,
+        "sizes": [
+          16,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0044",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          23,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 23,
+        "padding": 1,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0045",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          25,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 25,
+        "padding": 3,
+        "paddedPages": 28,
+        "sizes": [
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0046",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          27,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 27,
+        "padding": 1,
+        "paddedPages": 28,
+        "sizes": [
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0047",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          29,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 29,
+        "padding": 3,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0048",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          31,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 31,
+        "padding": 1,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0049",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          33,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 33,
+        "padding": 3,
+        "paddedPages": 36,
+        "sizes": [
+          32,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0050",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          35,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 35,
+        "padding": 1,
+        "paddedPages": 36,
+        "sizes": [
+          32,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0051",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          37,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 37,
+        "padding": 3,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0052",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          39,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 39,
+        "padding": 1,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0053",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          41,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 41,
+        "padding": 3,
+        "paddedPages": 44,
+        "sizes": [
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0054",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          43,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 43,
+        "padding": 1,
+        "paddedPages": 44,
+        "sizes": [
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0055",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          45,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 45,
+        "padding": 3,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0056",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          47,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 47,
+        "padding": 1,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0057",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          49,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 49,
+        "padding": 3,
+        "paddedPages": 52,
+        "sizes": [
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0058",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          51,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 51,
+        "padding": 1,
+        "paddedPages": 52,
+        "sizes": [
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0059",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          53,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 53,
+        "padding": 3,
+        "paddedPages": 56,
+        "sizes": [
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0060",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          55,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 55,
+        "padding": 1,
+        "paddedPages": 56,
+        "sizes": [
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0061",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          57,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 57,
+        "padding": 3,
+        "paddedPages": 60,
+        "sizes": [
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0062",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          59,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 59,
+        "padding": 1,
+        "paddedPages": 60,
+        "sizes": [
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0063",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          61,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 61,
+        "padding": 3,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0064",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          63,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 63,
+        "padding": 1,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0065",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          20,
+          [
+            6,
+            10
+          ]
+        ]
+      },
+      "expected": {
+        "error": "ALLOWED_SIZES_INVALID"
+      }
+    },
+    {
+      "id": "signature-vectors-0066",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          12,
+          [
+            6,
+            10
+          ]
+        ]
+      },
+      "expected": {
+        "error": "ALLOWED_SIZES_INVALID"
+      }
+    },
+    {
+      "id": "signature-vectors-0067",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          20,
+          []
+        ]
+      },
+      "expected": {
+        "error": "ALLOWED_SIZES_INVALID"
+      }
+    },
+    {
+      "id": "signature-vectors-0068",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          12,
+          []
+        ]
+      },
+      "expected": {
+        "error": "ALLOWED_SIZES_INVALID"
+      }
+    },
+    {
+      "id": "signature-vectors-0069",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          20,
+          [
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0070",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          12,
+          [
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0071",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          20,
+          [
+            20
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 20,
+        "padding": 0,
+        "paddedPages": 20,
+        "sizes": [
+          20
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0072",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          12,
+          [
+            20
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0073",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          20,
+          [
+            32,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "ALLOWED_SIZES_INVALID"
+      }
+    },
+    {
+      "id": "signature-vectors-0074",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          12,
+          [
+            32,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "ALLOWED_SIZES_INVALID"
+      }
+    },
+    {
+      "id": "signature-vectors-0075",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          20,
+          [
+            4,
+            8,
+            16,
+            32,
+            64
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 20,
+        "padding": 0,
+        "paddedPages": 20,
+        "sizes": [
+          16,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0076",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          12,
+          [
+            4,
+            8,
+            16,
+            32,
+            64
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 12,
+        "padding": 0,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0077",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          0,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "PAGES_RANGE"
+      }
+    },
+    {
+      "id": "signature-vectors-0078",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          -4,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "PAGES_RANGE"
+      }
+    },
+    {
+      "id": "signature-vectors-0079",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          4001,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "PAGES_RANGE"
+      }
+    },
+    {
+      "id": "signature-vectors-0080",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          5000,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "PAGES_RANGE"
+      }
+    },
+    {
+      "id": "signature-vectors-0081",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          2,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 2,
+        "padding": 2,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0082",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          6,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 6,
+        "padding": 2,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0083",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          10,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 10,
+        "padding": 2,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0084",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          14,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 14,
+        "padding": 2,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0085",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          22,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 22,
+        "padding": 2,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0086",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          26,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 26,
+        "padding": 2,
+        "paddedPages": 28,
+        "sizes": [
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0087",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          34,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 34,
+        "padding": 2,
+        "paddedPages": 36,
+        "sizes": [
+          32,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0088",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          38,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 38,
+        "padding": 2,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0089",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          42,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 42,
+        "padding": 2,
+        "paddedPages": 44,
+        "sizes": [
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0090",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          46,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 46,
+        "padding": 2,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0091",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          50,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 50,
+        "padding": 2,
+        "paddedPages": 52,
+        "sizes": [
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0092",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          54,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 54,
+        "padding": 2,
+        "paddedPages": 56,
+        "sizes": [
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0093",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          58,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 58,
+        "padding": 2,
+        "paddedPages": 60,
+        "sizes": [
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0094",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          62,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 62,
+        "padding": 2,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0095",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          66,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 66,
+        "padding": 2,
+        "paddedPages": 68,
+        "sizes": [
+          32,
+          32,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0096",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          70,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 70,
+        "padding": 2,
+        "paddedPages": 72,
+        "sizes": [
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0097",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          1,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 1,
+        "padding": 3,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0098",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          2,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 2,
+        "padding": 2,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0099",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          3,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 3,
+        "padding": 1,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0100",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          4,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 4,
+        "padding": 0,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0101",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          5,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 5,
+        "padding": 3,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0102",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          6,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 6,
+        "padding": 2,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0103",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          7,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 7,
+        "padding": 1,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0104",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          8,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 8,
+        "padding": 0,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0105",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          9,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 9,
+        "padding": 3,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0106",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          10,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 10,
+        "padding": 2,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0107",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          11,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 11,
+        "padding": 1,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0108",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          12,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 12,
+        "padding": 0,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0109",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          13,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 13,
+        "padding": 3,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0110",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          14,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 14,
+        "padding": 2,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0111",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          15,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 15,
+        "padding": 1,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0112",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          16,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 16,
+        "padding": 0,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0113",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          17,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 17,
+        "padding": 3,
+        "paddedPages": 20,
+        "sizes": [
+          16,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0114",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          18,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 18,
+        "padding": 2,
+        "paddedPages": 20,
+        "sizes": [
+          16,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0115",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          19,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 19,
+        "padding": 1,
+        "paddedPages": 20,
+        "sizes": [
+          16,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0116",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          20,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 20,
+        "padding": 0,
+        "paddedPages": 20,
+        "sizes": [
+          16,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0117",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          21,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 21,
+        "padding": 3,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0118",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          22,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 22,
+        "padding": 2,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0119",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          23,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 23,
+        "padding": 1,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0120",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          24,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 24,
+        "padding": 0,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0121",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          25,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 25,
+        "padding": 3,
+        "paddedPages": 28,
+        "sizes": [
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0122",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          26,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 26,
+        "padding": 2,
+        "paddedPages": 28,
+        "sizes": [
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0123",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          27,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 27,
+        "padding": 1,
+        "paddedPages": 28,
+        "sizes": [
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0124",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          28,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 28,
+        "padding": 0,
+        "paddedPages": 28,
+        "sizes": [
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0125",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          29,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 29,
+        "padding": 3,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0126",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          30,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 30,
+        "padding": 2,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0127",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          31,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 31,
+        "padding": 1,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0128",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          32,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 32,
+        "padding": 0,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0129",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          33,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 33,
+        "padding": 3,
+        "paddedPages": 36,
+        "sizes": [
+          32,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0130",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          34,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 34,
+        "padding": 2,
+        "paddedPages": 36,
+        "sizes": [
+          32,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0131",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          35,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 35,
+        "padding": 1,
+        "paddedPages": 36,
+        "sizes": [
+          32,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0132",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          36,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 36,
+        "padding": 0,
+        "paddedPages": 36,
+        "sizes": [
+          32,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0133",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          37,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 37,
+        "padding": 3,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0134",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          38,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 38,
+        "padding": 2,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0135",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          39,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 39,
+        "padding": 1,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0136",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          40,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 40,
+        "padding": 0,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0137",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          41,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 41,
+        "padding": 3,
+        "paddedPages": 44,
+        "sizes": [
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0138",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          42,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 42,
+        "padding": 2,
+        "paddedPages": 44,
+        "sizes": [
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0139",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          43,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 43,
+        "padding": 1,
+        "paddedPages": 44,
+        "sizes": [
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0140",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          44,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 44,
+        "padding": 0,
+        "paddedPages": 44,
+        "sizes": [
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0141",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          45,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 45,
+        "padding": 3,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0142",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          46,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 46,
+        "padding": 2,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0143",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          47,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 47,
+        "padding": 1,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0144",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          48,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 48,
+        "padding": 0,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0145",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          49,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 49,
+        "padding": 3,
+        "paddedPages": 52,
+        "sizes": [
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0146",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          50,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 50,
+        "padding": 2,
+        "paddedPages": 52,
+        "sizes": [
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0147",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          51,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 51,
+        "padding": 1,
+        "paddedPages": 52,
+        "sizes": [
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0148",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          52,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 52,
+        "padding": 0,
+        "paddedPages": 52,
+        "sizes": [
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0149",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          53,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 53,
+        "padding": 3,
+        "paddedPages": 56,
+        "sizes": [
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0150",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          54,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 54,
+        "padding": 2,
+        "paddedPages": 56,
+        "sizes": [
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0151",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          55,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 55,
+        "padding": 1,
+        "paddedPages": 56,
+        "sizes": [
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0152",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          56,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 56,
+        "padding": 0,
+        "paddedPages": 56,
+        "sizes": [
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0153",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          57,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 57,
+        "padding": 3,
+        "paddedPages": 60,
+        "sizes": [
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0154",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          58,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 58,
+        "padding": 2,
+        "paddedPages": 60,
+        "sizes": [
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0155",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          59,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 59,
+        "padding": 1,
+        "paddedPages": 60,
+        "sizes": [
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0156",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          60,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 60,
+        "padding": 0,
+        "paddedPages": 60,
+        "sizes": [
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0157",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          61,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 61,
+        "padding": 3,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0158",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          62,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 62,
+        "padding": 2,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0159",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          63,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 63,
+        "padding": 1,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0160",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          64,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 64,
+        "padding": 0,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0161",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          65,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 65,
+        "padding": 3,
+        "paddedPages": 68,
+        "sizes": [
+          32,
+          32,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0162",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          66,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 66,
+        "padding": 2,
+        "paddedPages": 68,
+        "sizes": [
+          32,
+          32,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0163",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          67,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 67,
+        "padding": 1,
+        "paddedPages": 68,
+        "sizes": [
+          32,
+          32,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0164",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          68,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 68,
+        "padding": 0,
+        "paddedPages": 68,
+        "sizes": [
+          32,
+          32,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0165",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          69,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 69,
+        "padding": 3,
+        "paddedPages": 72,
+        "sizes": [
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0166",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          70,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 70,
+        "padding": 2,
+        "paddedPages": 72,
+        "sizes": [
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0167",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          71,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 71,
+        "padding": 1,
+        "paddedPages": 72,
+        "sizes": [
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0168",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          72,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 72,
+        "padding": 0,
+        "paddedPages": 72,
+        "sizes": [
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0169",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          73,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 73,
+        "padding": 3,
+        "paddedPages": 76,
+        "sizes": [
+          32,
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0170",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          74,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 74,
+        "padding": 2,
+        "paddedPages": 76,
+        "sizes": [
+          32,
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0171",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          75,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 75,
+        "padding": 1,
+        "paddedPages": 76,
+        "sizes": [
+          32,
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0172",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          76,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 76,
+        "padding": 0,
+        "paddedPages": 76,
+        "sizes": [
+          32,
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0173",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          77,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 77,
+        "padding": 3,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0174",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          78,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 78,
+        "padding": 2,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0175",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          79,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 79,
+        "padding": 1,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0176",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          80,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 80,
+        "padding": 0,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0177",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          81,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 81,
+        "padding": 3,
+        "paddedPages": 84,
+        "sizes": [
+          32,
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0178",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          82,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 82,
+        "padding": 2,
+        "paddedPages": 84,
+        "sizes": [
+          32,
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0179",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          83,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 83,
+        "padding": 1,
+        "paddedPages": 84,
+        "sizes": [
+          32,
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0180",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          84,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 84,
+        "padding": 0,
+        "paddedPages": 84,
+        "sizes": [
+          32,
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0181",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          85,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 85,
+        "padding": 3,
+        "paddedPages": 88,
+        "sizes": [
+          32,
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0182",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          86,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 86,
+        "padding": 2,
+        "paddedPages": 88,
+        "sizes": [
+          32,
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0183",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          87,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 87,
+        "padding": 1,
+        "paddedPages": 88,
+        "sizes": [
+          32,
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0184",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          88,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 88,
+        "padding": 0,
+        "paddedPages": 88,
+        "sizes": [
+          32,
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0185",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          89,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 89,
+        "padding": 3,
+        "paddedPages": 92,
+        "sizes": [
+          32,
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0186",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          90,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 90,
+        "padding": 2,
+        "paddedPages": 92,
+        "sizes": [
+          32,
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0187",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          91,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 91,
+        "padding": 1,
+        "paddedPages": 92,
+        "sizes": [
+          32,
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0188",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          92,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 92,
+        "padding": 0,
+        "paddedPages": 92,
+        "sizes": [
+          32,
+          32,
+          16,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0189",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          93,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 93,
+        "padding": 3,
+        "paddedPages": 96,
+        "sizes": [
+          32,
+          32,
+          32
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0190",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          94,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 94,
+        "padding": 2,
+        "paddedPages": 96,
+        "sizes": [
+          32,
+          32,
+          32
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0191",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          95,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 95,
+        "padding": 1,
+        "paddedPages": 96,
+        "sizes": [
+          32,
+          32,
+          32
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0192",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          96,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 96,
+        "padding": 0,
+        "paddedPages": 96,
+        "sizes": [
+          32,
+          32,
+          32
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0193",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          97,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 97,
+        "padding": 3,
+        "paddedPages": 100,
+        "sizes": [
+          32,
+          32,
+          32,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0194",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          98,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 98,
+        "padding": 2,
+        "paddedPages": 100,
+        "sizes": [
+          32,
+          32,
+          32,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0195",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          99,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 99,
+        "padding": 1,
+        "paddedPages": 100,
+        "sizes": [
+          32,
+          32,
+          32,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0196",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          100,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 100,
+        "padding": 0,
+        "paddedPages": 100,
+        "sizes": [
+          32,
+          32,
+          32,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0197",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          101,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 101,
+        "padding": 3,
+        "paddedPages": 104,
+        "sizes": [
+          32,
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0198",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          102,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 102,
+        "padding": 2,
+        "paddedPages": 104,
+        "sizes": [
+          32,
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0199",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          103,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 103,
+        "padding": 1,
+        "paddedPages": 104,
+        "sizes": [
+          32,
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0200",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          104,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 104,
+        "padding": 0,
+        "paddedPages": 104,
+        "sizes": [
+          32,
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0201",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          105,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 105,
+        "padding": 3,
+        "paddedPages": 108,
+        "sizes": [
+          32,
+          32,
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0202",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          106,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 106,
+        "padding": 2,
+        "paddedPages": 108,
+        "sizes": [
+          32,
+          32,
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0203",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          107,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 107,
+        "padding": 1,
+        "paddedPages": 108,
+        "sizes": [
+          32,
+          32,
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0204",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          108,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 108,
+        "padding": 0,
+        "paddedPages": 108,
+        "sizes": [
+          32,
+          32,
+          32,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0205",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          109,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 109,
+        "padding": 3,
+        "paddedPages": 112,
+        "sizes": [
+          32,
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0206",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          110,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 110,
+        "padding": 2,
+        "paddedPages": 112,
+        "sizes": [
+          32,
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0207",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          111,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 111,
+        "padding": 1,
+        "paddedPages": 112,
+        "sizes": [
+          32,
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0208",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          112,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 112,
+        "padding": 0,
+        "paddedPages": 112,
+        "sizes": [
+          32,
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0209",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          113,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 113,
+        "padding": 3,
+        "paddedPages": 116,
+        "sizes": [
+          32,
+          32,
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0210",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          114,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 114,
+        "padding": 2,
+        "paddedPages": 116,
+        "sizes": [
+          32,
+          32,
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0211",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          115,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 115,
+        "padding": 1,
+        "paddedPages": 116,
+        "sizes": [
+          32,
+          32,
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0212",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          116,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 116,
+        "padding": 0,
+        "paddedPages": 116,
+        "sizes": [
+          32,
+          32,
+          32,
+          16,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0213",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          117,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 117,
+        "padding": 3,
+        "paddedPages": 120,
+        "sizes": [
+          32,
+          32,
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0214",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          118,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 118,
+        "padding": 2,
+        "paddedPages": 120,
+        "sizes": [
+          32,
+          32,
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0215",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          119,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 119,
+        "padding": 1,
+        "paddedPages": 120,
+        "sizes": [
+          32,
+          32,
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0216",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          120,
+          [
+            4,
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 120,
+        "padding": 0,
+        "paddedPages": 120,
+        "sizes": [
+          32,
+          32,
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0217",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          1,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 1,
+        "padding": 3,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0218",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          2,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 2,
+        "padding": 2,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0219",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          3,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 3,
+        "padding": 1,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0220",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          4,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 4,
+        "padding": 0,
+        "paddedPages": 4,
+        "sizes": [
+          4
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0221",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          5,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 5,
+        "padding": 3,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0222",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          6,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 6,
+        "padding": 2,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0223",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          7,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 7,
+        "padding": 1,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0224",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          8,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 8,
+        "padding": 0,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0225",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          9,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 9,
+        "padding": 3,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0226",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          10,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 10,
+        "padding": 2,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0227",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          11,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 11,
+        "padding": 1,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0228",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          12,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 12,
+        "padding": 0,
+        "paddedPages": 12,
+        "sizes": [
+          8,
+          4
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0229",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          13,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 13,
+        "padding": 3,
+        "paddedPages": 16,
+        "sizes": [
+          8,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0230",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          14,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 14,
+        "padding": 2,
+        "paddedPages": 16,
+        "sizes": [
+          8,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0231",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          15,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 15,
+        "padding": 1,
+        "paddedPages": 16,
+        "sizes": [
+          8,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0232",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          16,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 16,
+        "padding": 0,
+        "paddedPages": 16,
+        "sizes": [
+          8,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0233",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          17,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 17,
+        "padding": 3,
+        "paddedPages": 20,
+        "sizes": [
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0234",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          18,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 18,
+        "padding": 2,
+        "paddedPages": 20,
+        "sizes": [
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0235",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          19,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 19,
+        "padding": 1,
+        "paddedPages": 20,
+        "sizes": [
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0236",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          20,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 20,
+        "padding": 0,
+        "paddedPages": 20,
+        "sizes": [
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0237",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          21,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 21,
+        "padding": 3,
+        "paddedPages": 24,
+        "sizes": [
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0238",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          22,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 22,
+        "padding": 2,
+        "paddedPages": 24,
+        "sizes": [
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0239",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          23,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 23,
+        "padding": 1,
+        "paddedPages": 24,
+        "sizes": [
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0240",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          24,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 24,
+        "padding": 0,
+        "paddedPages": 24,
+        "sizes": [
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0241",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          25,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 25,
+        "padding": 3,
+        "paddedPages": 28,
+        "sizes": [
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0242",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          26,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 26,
+        "padding": 2,
+        "paddedPages": 28,
+        "sizes": [
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0243",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          27,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 27,
+        "padding": 1,
+        "paddedPages": 28,
+        "sizes": [
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0244",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          28,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 28,
+        "padding": 0,
+        "paddedPages": 28,
+        "sizes": [
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0245",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          29,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 29,
+        "padding": 3,
+        "paddedPages": 32,
+        "sizes": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0246",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          30,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 30,
+        "padding": 2,
+        "paddedPages": 32,
+        "sizes": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0247",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          31,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 31,
+        "padding": 1,
+        "paddedPages": 32,
+        "sizes": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0248",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          32,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 32,
+        "padding": 0,
+        "paddedPages": 32,
+        "sizes": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 4
+      }
+    },
+    {
+      "id": "signature-vectors-0249",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          33,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 33,
+        "padding": 3,
+        "paddedPages": 36,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0250",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          34,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 34,
+        "padding": 2,
+        "paddedPages": 36,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0251",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          35,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 35,
+        "padding": 1,
+        "paddedPages": 36,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0252",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          36,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 36,
+        "padding": 0,
+        "paddedPages": 36,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0253",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          37,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 37,
+        "padding": 3,
+        "paddedPages": 40,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0254",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          38,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 38,
+        "padding": 2,
+        "paddedPages": 40,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0255",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          39,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 39,
+        "padding": 1,
+        "paddedPages": 40,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0256",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          40,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 40,
+        "padding": 0,
+        "paddedPages": 40,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 5
+      }
+    },
+    {
+      "id": "signature-vectors-0257",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          41,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 41,
+        "padding": 3,
+        "paddedPages": 44,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 6
+      }
+    },
+    {
+      "id": "signature-vectors-0258",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          42,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 42,
+        "padding": 2,
+        "paddedPages": 44,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 6
+      }
+    },
+    {
+      "id": "signature-vectors-0259",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          43,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 43,
+        "padding": 1,
+        "paddedPages": 44,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 6
+      }
+    },
+    {
+      "id": "signature-vectors-0260",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          44,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 44,
+        "padding": 0,
+        "paddedPages": 44,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 6
+      }
+    },
+    {
+      "id": "signature-vectors-0261",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          45,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 45,
+        "padding": 3,
+        "paddedPages": 48,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 6
+      }
+    },
+    {
+      "id": "signature-vectors-0262",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          46,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 46,
+        "padding": 2,
+        "paddedPages": 48,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 6
+      }
+    },
+    {
+      "id": "signature-vectors-0263",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          47,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 47,
+        "padding": 1,
+        "paddedPages": 48,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 6
+      }
+    },
+    {
+      "id": "signature-vectors-0264",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          48,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 48,
+        "padding": 0,
+        "paddedPages": 48,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 6
+      }
+    },
+    {
+      "id": "signature-vectors-0265",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          49,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 49,
+        "padding": 3,
+        "paddedPages": 52,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 7
+      }
+    },
+    {
+      "id": "signature-vectors-0266",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          50,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 50,
+        "padding": 2,
+        "paddedPages": 52,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 7
+      }
+    },
+    {
+      "id": "signature-vectors-0267",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          51,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 51,
+        "padding": 1,
+        "paddedPages": 52,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 7
+      }
+    },
+    {
+      "id": "signature-vectors-0268",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          52,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 52,
+        "padding": 0,
+        "paddedPages": 52,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 7
+      }
+    },
+    {
+      "id": "signature-vectors-0269",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          53,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 53,
+        "padding": 3,
+        "paddedPages": 56,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 7
+      }
+    },
+    {
+      "id": "signature-vectors-0270",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          54,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 54,
+        "padding": 2,
+        "paddedPages": 56,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 7
+      }
+    },
+    {
+      "id": "signature-vectors-0271",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          55,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 55,
+        "padding": 1,
+        "paddedPages": 56,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 7
+      }
+    },
+    {
+      "id": "signature-vectors-0272",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          56,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 56,
+        "padding": 0,
+        "paddedPages": 56,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 7
+      }
+    },
+    {
+      "id": "signature-vectors-0273",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          57,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 57,
+        "padding": 3,
+        "paddedPages": 60,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 8
+      }
+    },
+    {
+      "id": "signature-vectors-0274",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          58,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 58,
+        "padding": 2,
+        "paddedPages": 60,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 8
+      }
+    },
+    {
+      "id": "signature-vectors-0275",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          59,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 59,
+        "padding": 1,
+        "paddedPages": 60,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 8
+      }
+    },
+    {
+      "id": "signature-vectors-0276",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          60,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 60,
+        "padding": 0,
+        "paddedPages": 60,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 8
+      }
+    },
+    {
+      "id": "signature-vectors-0277",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          61,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 61,
+        "padding": 3,
+        "paddedPages": 64,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 8
+      }
+    },
+    {
+      "id": "signature-vectors-0278",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          62,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 62,
+        "padding": 2,
+        "paddedPages": 64,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 8
+      }
+    },
+    {
+      "id": "signature-vectors-0279",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          63,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 63,
+        "padding": 1,
+        "paddedPages": 64,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 8
+      }
+    },
+    {
+      "id": "signature-vectors-0280",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          64,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 64,
+        "padding": 0,
+        "paddedPages": 64,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 8
+      }
+    },
+    {
+      "id": "signature-vectors-0281",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          65,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 65,
+        "padding": 3,
+        "paddedPages": 68,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 9
+      }
+    },
+    {
+      "id": "signature-vectors-0282",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          66,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 66,
+        "padding": 2,
+        "paddedPages": 68,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 9
+      }
+    },
+    {
+      "id": "signature-vectors-0283",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          67,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 67,
+        "padding": 1,
+        "paddedPages": 68,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 9
+      }
+    },
+    {
+      "id": "signature-vectors-0284",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          68,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 68,
+        "padding": 0,
+        "paddedPages": 68,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 9
+      }
+    },
+    {
+      "id": "signature-vectors-0285",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          69,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 69,
+        "padding": 3,
+        "paddedPages": 72,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 9
+      }
+    },
+    {
+      "id": "signature-vectors-0286",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          70,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 70,
+        "padding": 2,
+        "paddedPages": 72,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 9
+      }
+    },
+    {
+      "id": "signature-vectors-0287",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          71,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 71,
+        "padding": 1,
+        "paddedPages": 72,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 9
+      }
+    },
+    {
+      "id": "signature-vectors-0288",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          72,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 72,
+        "padding": 0,
+        "paddedPages": 72,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 9
+      }
+    },
+    {
+      "id": "signature-vectors-0289",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          73,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 73,
+        "padding": 3,
+        "paddedPages": 76,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 10
+      }
+    },
+    {
+      "id": "signature-vectors-0290",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          74,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 74,
+        "padding": 2,
+        "paddedPages": 76,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 10
+      }
+    },
+    {
+      "id": "signature-vectors-0291",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          75,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 75,
+        "padding": 1,
+        "paddedPages": 76,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 10
+      }
+    },
+    {
+      "id": "signature-vectors-0292",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          76,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 76,
+        "padding": 0,
+        "paddedPages": 76,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4
+        ],
+        "signatureCount": 10
+      }
+    },
+    {
+      "id": "signature-vectors-0293",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          77,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 77,
+        "padding": 3,
+        "paddedPages": 80,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 10
+      }
+    },
+    {
+      "id": "signature-vectors-0294",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          78,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 78,
+        "padding": 2,
+        "paddedPages": 80,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 10
+      }
+    },
+    {
+      "id": "signature-vectors-0295",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          79,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 79,
+        "padding": 1,
+        "paddedPages": 80,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 10
+      }
+    },
+    {
+      "id": "signature-vectors-0296",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          80,
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 80,
+        "padding": 0,
+        "paddedPages": 80,
+        "sizes": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "signatureCount": 10
+      }
+    },
+    {
+      "id": "signature-vectors-0297",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          1,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0298",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          2,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0299",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          3,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0300",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          4,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0301",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          5,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 5,
+        "padding": 3,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0302",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          6,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 6,
+        "padding": 2,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0303",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          7,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 7,
+        "padding": 1,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0304",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          8,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 8,
+        "padding": 0,
+        "paddedPages": 8,
+        "sizes": [
+          8
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0305",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          9,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0306",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          10,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0307",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          11,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0308",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          12,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0309",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          13,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 13,
+        "padding": 3,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0310",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          14,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 14,
+        "padding": 2,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0311",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          15,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 15,
+        "padding": 1,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0312",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          16,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 16,
+        "padding": 0,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0313",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          17,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0314",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          18,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0315",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          19,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0316",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          20,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0317",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          21,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 21,
+        "padding": 3,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0318",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          22,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 22,
+        "padding": 2,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0319",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          23,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 23,
+        "padding": 1,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0320",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          24,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 24,
+        "padding": 0,
+        "paddedPages": 24,
+        "sizes": [
+          16,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0321",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          25,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0322",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          26,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0323",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          27,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0324",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          28,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0325",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          29,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 29,
+        "padding": 3,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0326",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          30,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 30,
+        "padding": 2,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0327",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          31,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 31,
+        "padding": 1,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0328",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          32,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 32,
+        "padding": 0,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0329",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          33,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0330",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          34,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0331",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          35,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0332",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          36,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0333",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          37,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 37,
+        "padding": 3,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0334",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          38,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 38,
+        "padding": 2,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0335",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          39,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 39,
+        "padding": 1,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0336",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          40,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 40,
+        "padding": 0,
+        "paddedPages": 40,
+        "sizes": [
+          32,
+          8
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0337",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          41,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0338",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          42,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0339",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          43,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0340",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          44,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0341",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          45,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 45,
+        "padding": 3,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0342",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          46,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 46,
+        "padding": 2,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0343",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          47,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 47,
+        "padding": 1,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0344",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          48,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 48,
+        "padding": 0,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0345",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          49,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0346",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          50,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0347",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          51,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0348",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          52,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0349",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          53,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 53,
+        "padding": 3,
+        "paddedPages": 56,
+        "sizes": [
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0350",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          54,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 54,
+        "padding": 2,
+        "paddedPages": 56,
+        "sizes": [
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0351",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          55,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 55,
+        "padding": 1,
+        "paddedPages": 56,
+        "sizes": [
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0352",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          56,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 56,
+        "padding": 0,
+        "paddedPages": 56,
+        "sizes": [
+          32,
+          16,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0353",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          57,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0354",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          58,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0355",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          59,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0356",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          60,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0357",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          61,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 61,
+        "padding": 3,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0358",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          62,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 62,
+        "padding": 2,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0359",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          63,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 63,
+        "padding": 1,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0360",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          64,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 64,
+        "padding": 0,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0361",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          65,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0362",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          66,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0363",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          67,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0364",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          68,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0365",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          69,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 69,
+        "padding": 3,
+        "paddedPages": 72,
+        "sizes": [
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0366",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          70,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 70,
+        "padding": 2,
+        "paddedPages": 72,
+        "sizes": [
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0367",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          71,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 71,
+        "padding": 1,
+        "paddedPages": 72,
+        "sizes": [
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0368",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          72,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 72,
+        "padding": 0,
+        "paddedPages": 72,
+        "sizes": [
+          32,
+          32,
+          8
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0369",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          73,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0370",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          74,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0371",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          75,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0372",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          76,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0373",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          77,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 77,
+        "padding": 3,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0374",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          78,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 78,
+        "padding": 2,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0375",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          79,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 79,
+        "padding": 1,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0376",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          80,
+          [
+            8,
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 80,
+        "padding": 0,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0377",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          1,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0378",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          2,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0379",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          3,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0380",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          4,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0381",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          5,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0382",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          6,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0383",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          7,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0384",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          8,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0385",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          9,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0386",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          10,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0387",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          11,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0388",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          12,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0389",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          13,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 13,
+        "padding": 3,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0390",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          14,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 14,
+        "padding": 2,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0391",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          15,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 15,
+        "padding": 1,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0392",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          16,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 16,
+        "padding": 0,
+        "paddedPages": 16,
+        "sizes": [
+          16
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0393",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          17,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0394",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          18,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0395",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          19,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0396",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          20,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0397",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          21,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0398",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          22,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0399",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          23,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0400",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          24,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0401",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          25,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0402",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          26,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0403",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          27,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0404",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          28,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0405",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          29,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 29,
+        "padding": 3,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0406",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          30,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 30,
+        "padding": 2,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0407",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          31,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 31,
+        "padding": 1,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0408",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          32,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 32,
+        "padding": 0,
+        "paddedPages": 32,
+        "sizes": [
+          32
+        ],
+        "signatureCount": 1
+      }
+    },
+    {
+      "id": "signature-vectors-0409",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          33,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0410",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          34,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0411",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          35,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0412",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          36,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0413",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          37,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0414",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          38,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0415",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          39,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0416",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          40,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0417",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          41,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0418",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          42,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0419",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          43,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0420",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          44,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0421",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          45,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 45,
+        "padding": 3,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0422",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          46,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 46,
+        "padding": 2,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0423",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          47,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 47,
+        "padding": 1,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0424",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          48,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 48,
+        "padding": 0,
+        "paddedPages": 48,
+        "sizes": [
+          32,
+          16
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0425",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          49,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0426",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          50,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0427",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          51,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0428",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          52,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0429",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          53,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0430",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          54,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0431",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          55,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0432",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          56,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0433",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          57,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0434",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          58,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0435",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          59,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0436",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          60,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0437",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          61,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 61,
+        "padding": 3,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0438",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          62,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 62,
+        "padding": 2,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0439",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          63,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 63,
+        "padding": 1,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0440",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          64,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 64,
+        "padding": 0,
+        "paddedPages": 64,
+        "sizes": [
+          32,
+          32
+        ],
+        "signatureCount": 2
+      }
+    },
+    {
+      "id": "signature-vectors-0441",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          65,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0442",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          66,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0443",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          67,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0444",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          68,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0445",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          69,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0446",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          70,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0447",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          71,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0448",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          72,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0449",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          73,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0450",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          74,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0451",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          75,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0452",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          76,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "error": "SIGNATURE_UNREPRESENTABLE"
+      }
+    },
+    {
+      "id": "signature-vectors-0453",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          77,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 77,
+        "padding": 3,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0454",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          78,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 78,
+        "padding": 2,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0455",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          79,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 79,
+        "padding": 1,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    },
+    {
+      "id": "signature-vectors-0456",
+      "input": {
+        "op": "signaturePlan",
+        "args": [
+          80,
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      "expected": {
+        "originalPages": 80,
+        "padding": 0,
+        "paddedPages": 80,
+        "sizes": [
+          32,
+          32,
+          16
+        ],
+        "signatureCount": 3
+      }
+    }
+  ]
+}

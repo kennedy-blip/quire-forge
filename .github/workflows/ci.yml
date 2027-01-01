@@ -1,0 +1,55 @@
+name: ci
+
+on:
+  push:
+    branches: [arena/52444025-quire-forge]
+  pull_request:
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: TypeScript hygiene
+        run: npm run check:ts
+      - name: Unit tests
+        run: npm run test:unit
+      - name: Engine parity (JS)
+        run: npm run parity
+      - name: Build
+        run: npm run build
+
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+      - name: Vet
+        run: go vet ./...
+        working-directory: relay-go
+      - name: Test
+        run: go test ./...
+        working-directory: relay-go
+
+  e2e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: End-to-end tests
+        run: npm run test:e2e

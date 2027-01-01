@@ -1,0 +1,451 @@
+{
+  "cases": [
+    {
+      "id": "paper-vectors-0001",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          100
+        ]
+      },
+      "expected": 508
+    },
+    {
+      "id": "paper-vectors-0002",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          120
+        ]
+      },
+      "expected": 423
+    },
+    {
+      "id": "paper-vectors-0003",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          90
+        ]
+      },
+      "expected": 564
+    },
+    {
+      "id": "paper-vectors-0004",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          150
+        ]
+      },
+      "expected": 339
+    },
+    {
+      "id": "paper-vectors-0005",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          40
+        ]
+      },
+      "expected": 1270
+    },
+    {
+      "id": "paper-vectors-0006",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          80
+        ]
+      },
+      "expected": 635
+    },
+    {
+      "id": "paper-vectors-0007",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          200
+        ]
+      },
+      "expected": 254
+    },
+    {
+      "id": "paper-vectors-0008",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          250
+        ]
+      },
+      "expected": 203
+    },
+    {
+      "id": "paper-vectors-0009",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          400
+        ]
+      },
+      "expected": 127
+    },
+    {
+      "id": "paper-vectors-0010",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          41
+        ]
+      },
+      "expected": 1239
+    },
+    {
+      "id": "paper-vectors-0011",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          75
+        ]
+      },
+      "expected": 677
+    },
+    {
+      "id": "paper-vectors-0012",
+      "input": {
+        "op": "caliperFromPpi",
+        "args": [
+          508
+        ]
+      },
+      "expected": 100
+    },
+    {
+      "id": "paper-vectors-0013",
+      "input": {
+        "op": "caliperFromPpi",
+        "args": [
+          423
+        ]
+      },
+      "expected": 120
+    },
+    {
+      "id": "paper-vectors-0014",
+      "input": {
+        "op": "caliperFromPpi",
+        "args": [
+          564
+        ]
+      },
+      "expected": 90
+    },
+    {
+      "id": "paper-vectors-0015",
+      "input": {
+        "op": "caliperFromPpi",
+        "args": [
+          1270
+        ]
+      },
+      "expected": 40
+    },
+    {
+      "id": "paper-vectors-0016",
+      "input": {
+        "op": "caliperFromPpi",
+        "args": [
+          339
+        ]
+      },
+      "expected": 150
+    },
+    {
+      "id": "paper-vectors-0017",
+      "input": {
+        "op": "caliperFromPpi",
+        "args": [
+          254
+        ]
+      },
+      "expected": 200
+    },
+    {
+      "id": "paper-vectors-0018",
+      "input": {
+        "op": "caliperFromPpi",
+        "args": [
+          100
+        ]
+      },
+      "expected": 508
+    },
+    {
+      "id": "paper-vectors-0019",
+      "input": {
+        "op": "caliperFromPpi",
+        "args": [
+          200
+        ]
+      },
+      "expected": 254
+    },
+    {
+      "id": "paper-vectors-0020",
+      "input": {
+        "op": "caliperFromPpi",
+        "args": [
+          1
+        ]
+      },
+      "expected": 50800
+    },
+    {
+      "id": "paper-vectors-0021",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          320,
+          100
+        ]
+      },
+      "expected": 731520
+    },
+    {
+      "id": "paper-vectors-0022",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          200,
+          90
+        ]
+      },
+      "expected": 411480
+    },
+    {
+      "id": "paper-vectors-0023",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          96,
+          120
+        ]
+      },
+      "expected": 263347
+    },
+    {
+      "id": "paper-vectors-0024",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          48,
+          100
+        ]
+      },
+      "expected": 109728
+    },
+    {
+      "id": "paper-vectors-0025",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          400,
+          150
+        ]
+      },
+      "expected": 1371600
+    },
+    {
+      "id": "paper-vectors-0026",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          640,
+          90
+        ]
+      },
+      "expected": 1316736
+    },
+    {
+      "id": "paper-vectors-0027",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          16,
+          40
+        ]
+      },
+      "expected": 14630
+    },
+    {
+      "id": "paper-vectors-0028",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          8,
+          40
+        ]
+      },
+      "expected": 7315
+    },
+    {
+      "id": "paper-vectors-0029",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          1000,
+          120
+        ]
+      },
+      "expected": 2743200
+    },
+    {
+      "id": "paper-vectors-0030",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          300,
+          80
+        ]
+      },
+      "expected": 548640
+    },
+    {
+      "id": "paper-vectors-0031",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          0,
+          100
+        ]
+      },
+      "expected": {
+        "error": "PAPER_CALIPER_RANGE"
+      }
+    },
+    {
+      "id": "paper-vectors-0032",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          -4,
+          100
+        ]
+      },
+      "expected": {
+        "error": "PAPER_CALIPER_RANGE"
+      }
+    },
+    {
+      "id": "paper-vectors-0033",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          100,
+          0
+        ]
+      },
+      "expected": 508
+    },
+    {
+      "id": "paper-vectors-0034",
+      "input": {
+        "op": "ppiFromCaliper",
+        "args": [
+          100,
+          -1
+        ]
+      },
+      "expected": 508
+    },
+    {
+      "id": "paper-vectors-0035",
+      "input": {
+        "op": "caliperFromPpi",
+        "args": [
+          0
+        ]
+      },
+      "expected": {
+        "error": "PAPER_PPI_RANGE"
+      }
+    },
+    {
+      "id": "paper-vectors-0036",
+      "input": {
+        "op": "caliperFromPpi",
+        "args": [
+          -1
+        ]
+      },
+      "expected": {
+        "error": "PAPER_PPI_RANGE"
+      }
+    },
+    {
+      "id": "paper-vectors-0037",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          0,
+          100
+        ]
+      },
+      "expected": {
+        "error": "PAGES_INVALID"
+      }
+    },
+    {
+      "id": "paper-vectors-0038",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          321,
+          100
+        ]
+      },
+      "expected": {
+        "error": "PAGES_INVALID"
+      }
+    },
+    {
+      "id": "paper-vectors-0039",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          47,
+          100
+        ]
+      },
+      "expected": {
+        "error": "PAGES_INVALID"
+      }
+    },
+    {
+      "id": "paper-vectors-0040",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          320,
+          0
+        ]
+      },
+      "expected": {
+        "error": "PAPER_CALIPER_RANGE"
+      }
+    },
+    {
+      "id": "paper-vectors-0041",
+      "input": {
+        "op": "spineTicks",
+        "args": [
+          320,
+          -1
+        ]
+      },
+      "expected": {
+        "error": "PAPER_CALIPER_RANGE"
+      }
+    }
+  ]
+}

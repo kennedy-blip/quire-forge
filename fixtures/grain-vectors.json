@@ -1,0 +1,1840 @@
+{
+  "cases": [
+    {
+      "id": "grain-vectors-0001",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          6766560,
+          9601200,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0002",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          6766560,
+          9601200,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0003",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          6766560,
+          9601200,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0004",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          9601200,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0005",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          13578840,
+          9601200,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0006",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          9601200,
+          9601200,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0007",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          6766560,
+          9601200,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0008",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          19202400,
+          13578840,
+          9601200,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0009",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          4800600,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0010",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          4526280,
+          4526280,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 3,
+        "rows": 4,
+        "yield": 12,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0011",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          6766560,
+          9601200,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0012",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          6766560,
+          9601200,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0013",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          9601200,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0014",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          6766560,
+          9601200,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 4,
+        "rows": 3,
+        "yield": 12,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0015",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          9601200,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 4,
+        "rows": 3,
+        "yield": 12,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0016",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          0,
+          297,
+          148,
+          210,
+          "height"
+        ]
+      },
+      "expected": {
+        "error": "DIM_RANGE"
+      }
+    },
+    {
+      "id": "grain-vectors-0017",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          210,
+          0,
+          148,
+          210,
+          "height"
+        ]
+      },
+      "expected": {
+        "error": "DIM_RANGE"
+      }
+    },
+    {
+      "id": "grain-vectors-0018",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          210,
+          297,
+          0,
+          210,
+          "height"
+        ]
+      },
+      "expected": {
+        "error": "DIM_RANGE"
+      }
+    },
+    {
+      "id": "grain-vectors-0019",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          210,
+          297,
+          148,
+          0,
+          "height"
+        ]
+      },
+      "expected": {
+        "error": "DIM_RANGE"
+      }
+    },
+    {
+      "id": "grain-vectors-0020",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          210,
+          297,
+          148,
+          210,
+          "diagonal"
+        ]
+      },
+      "expected": {
+        "error": "GRAIN_AXIS_INVALID"
+      }
+    },
+    {
+      "id": "grain-vectors-0021",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          -210,
+          297,
+          148,
+          210,
+          "height"
+        ]
+      },
+      "expected": {
+        "error": "DIM_RANGE"
+      }
+    },
+    {
+      "id": "grain-vectors-0022",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          6766560,
+          9601200,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0023",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          6766560,
+          9601200,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0024",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          9601200,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0025",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          9601200,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0026",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          4526280,
+          4526280,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 3,
+        "yield": 6,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0027",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          4526280,
+          4526280,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 3,
+        "yield": 6,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0028",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          4800600,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0029",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          4800600,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0030",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          9601200,
+          13578840,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0031",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          9601200,
+          13578840,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0032",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          4572000,
+          4572000,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0033",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9601200,
+          13578840,
+          4572000,
+          4572000,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0034",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          6766560,
+          9601200,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0035",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          6766560,
+          9601200,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0036",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          9601200,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0037",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          9601200,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0038",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          4526280,
+          4526280,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 3,
+        "rows": 4,
+        "yield": 12,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0039",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          4526280,
+          4526280,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 3,
+        "rows": 4,
+        "yield": 12,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0040",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          4800600,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0041",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          4800600,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 4,
+        "yield": 8,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0042",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          9601200,
+          13578840,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0043",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          9601200,
+          13578840,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0044",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          4572000,
+          4572000,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 4,
+        "yield": 8,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0045",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          13578840,
+          19202400,
+          4572000,
+          4572000,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 4,
+        "yield": 8,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0046",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          6766560,
+          9601200,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0047",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          6766560,
+          9601200,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 3,
+        "yield": 3,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0048",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          9601200,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 3,
+        "yield": 3,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0049",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          9601200,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0050",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          4526280,
+          4526280,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 3,
+        "rows": 4,
+        "yield": 12,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0051",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          4526280,
+          4526280,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 3,
+        "rows": 4,
+        "yield": 12,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0052",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          4800600,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 3,
+        "rows": 3,
+        "yield": 9,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0053",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          4800600,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 4,
+        "yield": 8,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0054",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          9601200,
+          13578840,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0055",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          9601200,
+          13578840,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0056",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          4572000,
+          4572000,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 3,
+        "rows": 4,
+        "yield": 12,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0057",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          14630400,
+          20574000,
+          4572000,
+          4572000,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 3,
+        "rows": 4,
+        "yield": 12,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0058",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          6766560,
+          9601200,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0059",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          6766560,
+          9601200,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0060",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          9601200,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0061",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          9601200,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0062",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          4526280,
+          4526280,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0063",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          4526280,
+          4526280,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0064",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          4800600,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0065",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          4800600,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0066",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          9601200,
+          13578840,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0067",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          9601200,
+          13578840,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0068",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          4572000,
+          4572000,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0069",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          6766560,
+          9601200,
+          4572000,
+          4572000,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 2,
+        "yield": 2,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0070",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          6766560,
+          9601200,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0071",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          6766560,
+          9601200,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0072",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          9601200,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0073",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          9601200,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0074",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          4526280,
+          4526280,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0075",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          4526280,
+          4526280,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0076",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          4800600,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0077",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          4800600,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 1,
+        "rows": 1,
+        "yield": 1,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0078",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          9601200,
+          13578840,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0079",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          9601200,
+          13578840,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_IMPOSSIBLE",
+        "cols": 0,
+        "rows": 0,
+        "yield": 0,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0080",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          4572000,
+          4572000,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0081",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          9144000,
+          9144000,
+          4572000,
+          4572000,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0082",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          6766560,
+          9601200,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 4,
+        "rows": 3,
+        "yield": 12,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0083",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          6766560,
+          9601200,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 5,
+        "yield": 10,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0084",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          9601200,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 5,
+        "yield": 10,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0085",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          9601200,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 4,
+        "rows": 3,
+        "yield": 12,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0086",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          4526280,
+          4526280,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 6,
+        "rows": 8,
+        "yield": 48,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0087",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          4526280,
+          4526280,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 6,
+        "rows": 8,
+        "yield": 48,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0088",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          4800600,
+          6766560,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 5,
+        "rows": 5,
+        "yield": 25,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0089",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          4800600,
+          6766560,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 4,
+        "rows": 7,
+        "yield": 28,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0090",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          9601200,
+          13578840,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 2,
+        "rows": 2,
+        "yield": 4,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0091",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          9601200,
+          13578840,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 2,
+        "rows": 3,
+        "yield": 6,
+        "rotated": true
+      }
+    },
+    {
+      "id": "grain-vectors-0092",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          4572000,
+          4572000,
+          "height"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ALIGNED",
+        "cols": 6,
+        "rows": 7,
+        "yield": 42,
+        "rotated": false
+      }
+    },
+    {
+      "id": "grain-vectors-0093",
+      "input": {
+        "op": "grainFit",
+        "args": [
+          27980640,
+          36210240,
+          4572000,
+          4572000,
+          "width"
+        ]
+      },
+      "expected": {
+        "code": "GRAIN_ROTATED",
+        "cols": 6,
+        "rows": 7,
+        "yield": 42,
+        "rotated": true
+      }
+    }
+  ]
+}

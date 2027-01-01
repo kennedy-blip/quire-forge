@@ -1,0 +1,41 @@
+{
+  "name": "quire-forge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QUIRE-FORGE - book imposition and binding studio",
+  "type": "module",
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/generate-sw-precache.mjs",
+    "preview": "vite preview",
+    "test:unit": "vitest run --environment jsdom",
+    "test:e2e": "playwright test",
+    "check:ts": "node scripts/check-typescript.mjs",
+    "audit": "node scripts/audit-sources.mjs",
+    "parity": "node scripts/parity.mjs",
+    "parity:rust": "node scripts/parity.mjs --with-rust",
+    "parity:all": "node scripts/parity.mjs --with-rust",
+    "cap:sync": "cap sync android",
+    "apk:hub": "node scripts/prepare-apk-hub.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "fflate": "^0.8.2",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "@playwright/test": "^1.48.2",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/test-utils": "^2.4.6",
+    "fake-indexeddb": "^6.0.0",
+    "jsdom": "^25.0.1",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}

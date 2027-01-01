@@ -1,0 +1,101 @@
+/* Four themes. Grain is applied only to chrome and drawer surfaces via the
+   .qf-chrome-grain class, never over the sheet canvas. */
+
+body[data-theme="dark-obsidian"] {
+  --bg: #0b0e14;
+  --fg: #eef2f8;
+  --muted: #aab4c6;
+  --panel: rgba(22, 27, 40, 0.55);
+  --panel-strong: rgba(16, 20, 30, 0.92);
+  --border: rgba(255, 255, 255, 0.12);
+  --accent: #4f8cff;
+  --accent-fg: #0b0e14;
+  --ok: #4ecf82;
+  --warn: #f0b43c;
+  --danger: #e05b5b;
+  --sheet-matte: #10141d;
+  background: #0b0e14;
+  color: #eef2f8;
+}
+
+body[data-theme="daylight-frost"] {
+  --bg: #eef1f6;
+  --fg: #1b2430;
+  --muted: #4c5a6d;
+  --panel: rgba(255, 255, 255, 0.62);
+  --panel-strong: rgba(255, 255, 255, 0.94);
+  --border: rgba(27, 36, 48, 0.14);
+  --accent: #1f5fd0;
+  --accent-fg: #ffffff;
+  --ok: #177a44;
+  --warn: #8a5a00;
+  --danger: #b32525;
+  --sheet-matte: #f4f6fa;
+  background: #eef1f6;
+  color: #1b2430;
+}
+body[data-theme="daylight-frost"] .qf-dock {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(27, 36, 48, 0.12);
+  box-shadow: 0 12px 40px rgba(27, 36, 48, 0.18);
+}
+body[data-theme="daylight-frost"] .qf-drawer { background: rgba(252, 253, 255, 0.94); }
+body[data-theme="daylight-frost"] .qf-btn { background: rgba(27, 36, 48, 0.08); border-color: rgba(27, 36, 48, 0.16); }
+body[data-theme="daylight-frost"] .qf-input,
+body[data-theme="daylight-frost"] .qf-select,
+body[data-theme="daylight-frost"] .qf-textarea { background: rgba(27, 36, 48, 0.05); border-color: rgba(27, 36, 48, 0.16); }
+
+body[data-theme="darkroom-amber"] {
+  --bg: #120d07;
+  --fg: #ffe9c4;
+  --muted: #d6b284;
+  --panel: rgba(40, 26, 14, 0.62);
+  --panel-strong: rgba(30, 19, 10, 0.94);
+  --border: rgba(255, 220, 160, 0.18);
+  --accent: #f0b43c;
+  --accent-fg: #1b1206;
+  --ok: #6fd39a;
+  --warn: #ffc15e;
+  --danger: #ff8f6b;
+  --sheet-matte: #1d1409;
+  background: #120d07;
+  color: #ffe9c4;
+}
+
+body[data-theme="eco-glass"] {
+  --bg: #07130d;
+  --fg: #e7f5ec;
+  --muted: #a9ccba;
+  --panel: rgba(14, 34, 24, 0.58);
+  --panel-strong: rgba(10, 26, 18, 0.94);
+  --border: rgba(190, 255, 214, 0.14);
+  --accent: #3fd08a;
+  --accent-fg: #06220f;
+  --ok: #6fe0a3;
+  --warn: #e0cf62;
+  --danger: #ff7a6b;
+  --sheet-matte: #0b1a12;
+  background: #07130d;
+  color: #e7f5ec;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.qf-topbar, .qf-dock, .qf-panel, .qf-drawer {
+  background-color: var(--panel);
+  border-color: var(--border);
+  color: var(--fg);
+}
+
+.qf-drawer { background-color: var(--panel-strong); }
+.qf-topbar { background-color: rgba(18, 22, 34, 0.55); }
+
+body[data-theme="daylight-frost"] .qf-topbar { background-color: rgba(255, 255, 255, 0.62); border-bottom-color: rgba(27, 36, 48, 0.12); }
+body[data-theme="darkroom-amber"] .qf-topbar { background-color: rgba(30, 19, 10, 0.6); }
+body[data-theme="eco-glass"] .qf-topbar { background-color: rgba(10, 26, 18, 0.6); }
+
+button { font-family: inherit; color: inherit; }
+li, p, span { color: inherit; }

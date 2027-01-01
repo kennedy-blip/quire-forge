@@ -1,0 +1,15 @@
+node_modules/
+dist/
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.log
+.DS_Store
+playwright-report/
+test-results/
+android/app/src/main/assets/public/
+verification-report.json
+parity-report.json
+source-audit.json
+android/app/src/main/assets/hub-manifest.json
